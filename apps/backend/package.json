@@ -15,7 +15,8 @@
     "start:debug": "nest start --debug --watch --env-file .env",
     "start:prod": "node dist/main",
     "lint": "oxlint --type-aware src/",
-    "dev": "nest start --watch"
+    "dev": "nest start --watch",
+    "seed:rooms": "tsx src/seeds/room.seeder.ts"
   },
   "dependencies": {
     "@hotel-management/schemas": "*",
@@ -29,6 +30,7 @@
     "@nestjsplus/cookies": "^1.1.1",
     "@types/bcrypt": "^6.0.0",
     "bcrypt": "^6.0.0",
+    "dotenv": "^18.0.3",
     "jose": "^6.3.0",
     "mongoose": "^9.13.2",
     "reflect-metadata": "^0.2.2",
@@ -45,6 +47,7 @@
     "oxlint-tsgolint": "^7.0.2001",
     "prettier": "^3.4.2",
     "source-map-support": "^0.5.21",
+    "tsx": "^4.23.15",
     "typescript": "^6.0.2"
   }
 }
