@@ -7,6 +7,7 @@ import { MongooseModule } from '@nestjs/mongoose';
 export const { ObserveModule, ObserveInstrument } = createObserveModule();
 import { ConfigModule } from '@nestjs/config';
 import { AuthModule } from './auth/auth.module.js';
+import { RoomModule } from './room/room.module.js';
 
 const MONGO_URI =
   process.env.MONGO_URI ??
@@ -27,6 +28,7 @@ const MONGO_URI =
       serviceId: 'backend',
     }),
     AuthModule,
+    RoomModule,
   ],
   controllers: [AppController],
   providers: [AppService],

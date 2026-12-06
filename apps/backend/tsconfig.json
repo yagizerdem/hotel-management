@@ -8,6 +8,6 @@
     "rootDir": ".",
     "incremental": true,
     "strictPropertyInitialization": false,
-    "types": ["vitest/globals", "node"]
+    "types": ["node"]
   }
 }
